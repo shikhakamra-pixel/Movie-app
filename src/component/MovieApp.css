@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #090909;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1{
+    font-size: 6rem;
+    font-family: "Anta", sans-serif;
+    font-style: normal;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #f9f9f9;
+    font-weight: 700;
+}
+
+.app {
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.search-input {
+  padding: 12px 18px;
+  width: 300px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+}
+
+.search-button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background: #020617;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.rating {
+  color: gold;
+}
+
+.loading,
+.no-results {
+  text-align: center;
+  margin-top: 20px;
+}
